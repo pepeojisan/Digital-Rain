@@ -21,6 +21,7 @@ Digital-Rain/
 │   └── main.cpp
 ├── images/
 │   └── demo.gif
+├── LICENSE
 ├── README.md
 └── .gitignore
 ```
