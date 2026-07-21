@@ -113,7 +113,7 @@ int main() {
         for(int i = 0; i < W; i++) {
             for(const auto& r: rains[i]) {
                 long long head = getHead(r);
-                if(head <= H + 1) {
+                if(head <= H) {
                     cout << "\033[" << head << ";" << i + 1 << "H";
                     cout << randChar();
                 }
